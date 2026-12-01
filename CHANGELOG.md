@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.0](https://github.com/malhashemi/dubstack/compare/v0.5.0...v0.6.0) (2026-12-01)
+
+
+### Features
+
+* add an issue-triage skill ([#18](https://github.com/malhashemi/dubstack/issues/18)) ([84b20b6](https://github.com/malhashemi/dubstack/commit/84b20b630caa5a2d247011258e2b5634476a614d))
+
 ## [0.5.0](https://github.com/malhashemi/dubstack/compare/v0.4.0...v0.5.0) (2026-11-28)
 
 
