@@ -11,7 +11,7 @@ Check what the repository can use with the API (see [GitHub mechanics](github.md
 - **Kind:** the issue types Bug and Feature. Available on personal and organization repositories.
 - **Decision and progress:** issue statuses, where available. Backlog is undecided, Todo is accepted, In progress and In review are being built, and Done, Not planned, and Duplicate close the issue. Statuses are a public preview, so the contributing guide describes what each status means rather than how it is set. Without statuses, use an `accepted` label for accepted issues and the close reasons `not planned` and `duplicate`.
 - **Waiting on the reporter:** a `needs-info` label. The issue stays undecided until the reporter answers.
-- **Urgency and size:** issue fields, which only organizations have. Priority orders accepted work, with Urgent meaning a dependent is blocked. Effort is the maintainers' estimate. On a personal repository, a `blocking` label marks a blocked dependent, and effort stays on the triage page.
+- **Urgency and size:** the issue fields Priority and Effort. Priority orders accepted work, with Urgent meaning a dependent is blocked. Effort is the maintainers' estimate. Fields belong to the repository's owner, personal account or organization, and are managed in the owner's settings, so a repository can have none. When it has none, offer to add them there. If the user declines, a `blocking` label marks a blocked dependent and effort stays on the triage page.
 - **Security:** a `security` label for issues that weaken a security boundary. It says what kind of problem the issue is, not how urgent it is, so it stays a label alongside Priority.
 - **Release:** a milestone per coming release, holding the accepted issues planned for it.
 
@@ -29,7 +29,7 @@ Write the process in `CONTRIBUTING.md`, in the root, `docs/`, or `.github/`. It 
 
 The guide covers:
 
-- **Filing:** search open and closed issues first. File one problem per issue, with the area first in the title. From the command line, set the type and pass the body as a file, for example `gh issue create --repo <owner>/<repo> --type Bug --title "<area>: <problem>" --body-file bug.md`. Give the body sections for each kind, the same as the web forms: for a bug, versions, the reporting app or context, what happens, what should happen, and impact; for a feature, the reporting app or context, the problem, the workaround today, why it belongs here, and an optional suggested shape.
+- **Filing:** search open and closed issues first. File one problem per issue, with the area first in the title. From the command line, pass the body as a file, for example `gh issue create --repo <owner>/<repo> --type Bug --title "<area>: <problem>" --body-file bug.md`. Setting the type needs push access to the repository; reporters without it leave out `--type`, and triage sets it. `gh` creates the issue before it sets the type, so after an error, check whether the issue exists before filing it again. Give the body sections for each kind, the same as the web forms: for a bug, versions, the reporting app or context, what happens, what should happen, and impact; for a feature, the reporting app or context, the problem, the workaround today, why it belongs here, and an optional suggested shape.
 - **How decisions are made:** the acceptance rule, and a table of what each mark means on the issue.
 - **Security reports:** where a security problem goes. A public repository uses private vulnerability reporting and a `SECURITY.md`.
 - **What is changing:** link where dependents see what is planned (the milestones), what will not happen (the issues closed as not planned), and what was released (the repository's changelog or release notes). Link the release mechanism the repository already has. When it has none, tell the user that dependents cannot see what each release contains; setting one up is separate work.
@@ -43,4 +43,4 @@ Add a web form for each kind that sets its type and has the same sections as the
 
 ## Telling dependents' agents
 
-Agents that file issues follow the process only when their instructions point to it. Give the user a message in a Markdown code block for each dependent agent's session or instructions: read the contributing guide before filing, search first, set the type, use the body sections, and leave marks to the maintainers.
+Agents that file issues follow the process only when their instructions point to it. Give the user a message in a Markdown code block for each dependent agent's session or instructions: read the contributing guide before filing, search first, set the type when they have access, use the body sections, and leave marks to the maintainers.

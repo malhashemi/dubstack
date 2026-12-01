@@ -25,7 +25,7 @@ Resolve this skill's bundled files against the directory containing this `SKILL.
 
 Find the pull request for the branch with `gh pr view`. Uncommitted changes that belong to the work are unfinished implementation: report them rather than publish them, and leave unrelated changes alone. Push the branch when it has commits the remote lacks, and never force-push. When no pull request exists, create one against the repository's default branch unless the handoff names another base, as a draft only when the user or the repository asks for drafts. When one exists, update it: commits since the last description, such as a fix for a failed owner check, are part of what it describes.
 
-Give the pull request a title that says what lands, following the repository's conventions. Open the body with one line of available links: the issue, the goal and stage pages listed at the top of the issue, and the walkthrough when present. Use a closing keyword for each issue merging completes, including the issue's sub-issues that the change addresses. List each link once and omit the pull request's own URL.
+Give the pull request a title that says what lands, following the repository's conventions. Open the body with one line of available links: the issue, the goal and stage pages listed at the top of the issue, and the walkthrough when present. Use a closing keyword for each issue merging completes, including sub-issues of the goal's issue that the change completes. List each link once and omit the pull request's own URL.
 
 Save the body as `pr-description.md` in the artifact directory, without front matter, and publish it with `--body-file`. Keep these four sections, using "None." for an empty section:
 

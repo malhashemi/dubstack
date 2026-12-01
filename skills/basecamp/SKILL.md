@@ -78,7 +78,7 @@ Continue at the recorded paths. Keep the page local, open it for the user, and l
 
 Basecamp is the only writer of the record and page, including page work delegated to its renderer. Stages read the record and own the artifacts they create in the goal's directory.
 
-A goal is complete when its change has merged, or when the requested outcome has been delivered if no code change was needed. Record completion as the final stage and set its `status` in `goals/goals.json` to `done`. Promote this goal's proposals in `glossary/glossary.json` to `current`, remove their `goal` fields, and replace any current entries with the same `id`. Preserve other goals' proposals and tell the user about open comment threads on the promoted terms. Refresh and publish the page as for any completed stage, and close the issue and its sub-issues if the merge did not close them.
+A goal is complete when its change has merged, or when the requested outcome has been delivered if no code change was needed. Record completion as the final stage and set its `status` in `goals/goals.json` to `done`. Promote this goal's proposals in `glossary/glossary.json` to `current`, remove their `goal` fields, and replace any current entries with the same `id`. Preserve other goals' proposals and tell the user about open comment threads on the promoted terms. Refresh and publish the page as for any completed stage, and close the issue, and each sub-issue the goal added because it addresses it, if the merge did not close them.
 
 ## The page
 

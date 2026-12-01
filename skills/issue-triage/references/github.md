@@ -13,7 +13,7 @@ gh issue close <n> --duplicate-of <original>
 
 ## What the repository has
 
-One query shows the statuses and fields available, with their IDs. `planningStatuses` is null where statuses are unavailable, and `issueFields` is empty where the owner has none, as on personal accounts.
+One query shows the statuses and fields available, with their IDs. `planningStatuses` is null where statuses are unavailable, and `issueFields` is empty where the owner, a personal account or an organization, has not set any up in its settings.
 
 ```sh
 gh api graphql -F o=<owner> -F n=<repo> -f query='
@@ -29,7 +29,7 @@ An issue's node ID comes from `gh issue view <n> --json id --jq .id`.
 
 ## Statuses
 
-`setIssueStatus` closes or reopens the issue as the status requires, so in a repository with statuses, close through the status rather than `gh issue close`. Closing as Duplicate needs the original's node ID.
+`setIssueStatus` closes or reopens the issue as the status requires, and closing an issue sets the matching closed status. Setting the status directly states the decision in one step. Closing as Duplicate needs the original's node ID.
 
 ```sh
 gh api graphql -F issue=<issue node id> -F status=<status id> -f query='
@@ -55,6 +55,12 @@ Verify what an issue shows after applying:
 ```sh
 gh api graphql -F o=<owner> -F n=<repo> -F num=<n> -f query='
 query($o:String!,$n:String!,$num:Int!){ repository(owner:$o,name:$n){ issue(number:$num){
-  state issueType{ name } status{ name } milestone{ title } labels(first:20){ nodes{ name } }
-  issueFieldValues(first:10){ nodes{ ... on IssueFieldSingleSelectValue { name field{ ... on IssueFieldSingleSelect { name } } } } } } } }'
+  state stateReason duplicateOf{ number } issueType{ name } status{ name } milestone{ title }
+  labels(first:20){ nodes{ name } }
+  issueFieldValues(first:10){ nodes{
+    ... on IssueFieldSingleSelectValue { name field{ ... on IssueFieldSingleSelect { name } } }
+    ... on IssueFieldDateValue { value field{ ... on IssueFieldDate { name } } } } }
+  comments(last:5){ nodes{ author{ login } body } } } } }'
 ```
+
+`stateReason` tells a close as not planned from one as completed or duplicate, and the latest comments show whether the reply was posted as approved.

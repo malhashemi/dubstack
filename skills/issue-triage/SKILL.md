@@ -27,15 +27,15 @@ Read [the support process](references/process.md) before proposing one.
 
 ### Take the snapshot
 
-Undecided issues are the open ones without a decision: not accepted, and not waiting on a reporter who has yet to answer a `needs-info` question. Open issues already accepted are not re-triaged. Include accepted issues still open in the milestone of a version that has already been released, so the user can reschedule them.
+Undecided issues are the open ones without a decision: not accepted, not waiting on a reporter who has yet to answer a `needs-info` question, and not already carried by a goal, as an issue with a `stage:` label or its sub-issues are. Open issues already accepted are not re-triaged. Include accepted issues still open in the milestone of a version that has already been released, so the user can reschedule them.
 
-Save the snapshot, with each issue's body and comments, where the researchers can read it. Issues filed while the user decides join the page through the same research and writing.
+Save the snapshot, with each issue's body, comments, and current marks, where the researchers can read it. Issues filed while the user decides join the page through the same research and writing.
 
 ### Research each issue
 
 Researchers judge each issue against the code and the repository's acceptance rule, not against how the issue is phrased. Start them in fresh contexts with [the researcher brief](references/researcher-brief.md), the acceptance rule as the repository states it, the snapshot, and their range of issues. Split the issues among researchers by how many there are, following your standing guidance on models and delegation. Researchers write their findings to files and change nothing in the repository or on GitHub.
 
-Check every file covers its range before building on it.
+Check every file covers its range before building on it. Reconcile duplicates across ranges, so that two issues do not each name the other as the original.
 
 ### Explain each issue plainly
 
@@ -56,21 +56,25 @@ Use `visualize-html` for the page. When the project has a Dossier tree, recorded
 - the plain copy first, with the original title, the researcher's reasoning, and its file references collapsed beneath it;
 - the recommendation, and controls for each decision the process allows: accept, decline, needs info, or duplicate;
 - for an accepted issue, the scheduling the process records, such as a milestone, priority, and effort, with the researcher's estimate filled in;
-- for a decline, needs info, or duplicate, the draft reply, editable;
+- for a decline, needs info, or duplicate, the reply, editable, and for a duplicate the original issue, editable. When the user picks one of these and no draft exists, the card asks for the reply or the original;
 - an optional note to the agent.
 
 Put security-relevant issues first. Let the user filter by type, area, recommendation, security, and whether an issue is decided or differs from the recommendation, and accept the recommendation for every visible undecided card at once.
 
-The returned decisions say what to apply to each issue on GitHub. They separate recommendations kept as proposed from changed ones and from issues left undecided, and they quote edited replies and notes.
+The returned decisions say what to apply to each issue on GitHub: the decision, its exact reply, the original for a duplicate, and the scheduling and labels. They separate recommendations kept as proposed from changed ones and from issues left undecided, and they quote edited replies and notes.
 
 Check the page in a browser before handing it to the user, including a decision and its returned text.
 
 ### Apply the decisions
 
-Read [GitHub mechanics](references/github.md) before applying, for the commands statuses and fields need. For each decided issue, post the reply first, then apply the type, decision, scheduling, and labels; close declined and duplicate issues as the process says. Verify on GitHub that each issue shows what the user decided.
+Read [GitHub mechanics](references/github.md) before applying, for the commands statuses and fields need.
+
+Before writing to an issue, read it again. When its marks or comments changed since the snapshot, such as another maintainer deciding it or the reporter adding facts, leave it and bring it back to the user with what changed. Otherwise post the reply first, then apply the type, decision, scheduling, and labels, and close declined and duplicate issues as the process says. When resuming an interrupted round, check which replies are already posted before posting any.
+
+Verify on GitHub that each issue shows what the user decided: its state and close reason, the original for a duplicate, its status, fields, milestone, and labels, and the reply as approved.
 
 ## Completion
 
 Setting up the process is complete when the user has agreed it, it is on GitHub and in the repository as agreed, and the message for dependents' agents is ready.
 
-A triage round is complete when every issue the user decided shows that decision on GitHub, each reply is posted as approved, and undecided issues are untouched. Report what was applied, with counts per decision, and anything that failed with its reason. Recommendations on a page are not decisions, and a page the user has not returned is not a finished round.
+A triage round is complete when every issue the user decided shows that decision on GitHub, each reply is posted as approved, undecided issues are untouched, and issues that changed since the snapshot are back with the user. Report what was applied, with counts per decision, and anything that failed with its reason. Recommendations on a page are not decisions, and a page the user has not returned is not a finished round.
