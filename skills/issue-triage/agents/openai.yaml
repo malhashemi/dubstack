@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue Triage"
+  short_description: "Decide which GitHub issues to take on from a plain-language page, and set up how people and agents file them"
+  default_prompt: "Use $issue-triage to triage this repository's undecided issues: research each against the code, explain it plainly with its impact, let me decide each on a page, and apply my decisions on GitHub with replies."

@@ -111,7 +111,7 @@ The [skills CLI](https://github.com/vercel-labs/skills) asks which agents to ins
 - The GitHub CLI, signed in, for issues and pull requests.
 - Python 3 for the bundled scripts, and [uv](https://docs.astral.sh/uv/) for the brand toolkit.
 
-Some skills work without Dossier: `orchestration-setup`, `stack-preferences`, `upstream-source`, `test-suite-audit`, `ship`, `refine`, `describe-pr`, `babysit-pr`, `modernize`, `brand-skill-generator`, `visualize-html`, `svg-design`, and `skill-writing`.
+Some skills work without Dossier: `orchestration-setup`, `stack-preferences`, `upstream-source`, `test-suite-audit`, `issue-triage`, `ship`, `refine`, `describe-pr`, `babysit-pr`, `modernize`, `brand-skill-generator`, `visualize-html`, `svg-design`, and `skill-writing`.
 
 ## Start here
 
@@ -149,7 +149,7 @@ Every goal starts at `basecamp`. It chooses the route by what remains unresolved
 | An approved outline | `implement-outline`, one continuous run |
 | A committed change | `describe-pr`, then `babysit-pr` until reviewers clear it |
 
-Every stage hands back to basecamp, which records it on the goal's page and writes the handoff that starts the next. Between features, architecture review, dependency updates, and incoming issues all become goals the same way. Two skills run without a goal and end at a pull request of their own: `ship`, for work a conversation has already settled, and `test-suite-audit`, on demand. The [guide's map](skills/dubstack/references/flow.md) covers the whole flow.
+Every stage hands back to basecamp, which records it on the goal's page and writes the handoff that starts the next. Between features, architecture review, dependency updates, and incoming issues all become goals the same way, with `issue-triage` first helping you decide which issues to take on. Two skills run without a goal and end at a pull request of their own: `ship`, for work a conversation has already settled, and `test-suite-audit`, on demand. The [guide's map](skills/dubstack/references/flow.md) covers the whole flow.
 
 ### A goal, start to finish
 
@@ -203,6 +203,7 @@ Every stage hands back to basecamp, which records it on the goal's page and writ
 
 | Skill | What it does |
 |---|---|
+| [`issue-triage`](skills/issue-triage/SKILL.md) | Researches undecided issues, explains each plainly for you to decide on a page, and applies your decisions with replies; sets up how people and agents file issues |
 | [`basecamp`](skills/basecamp/SKILL.md) | Takes in a goal, chooses its next stage, and keeps its record and page current |
 | [`research`](skills/research/SKILL.md) | Finds out how things are, with every finding sourced and dated |
 | [`prototype`](skills/prototype/SKILL.md) | Builds and revises a clickable prototype on Dossier so people can walk through an experience before deciding or approving |
