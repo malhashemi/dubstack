@@ -48,14 +48,14 @@ A new kind of stage joins the route as a row here: what it is, its skill, when i
 
 ## Starting the goal
 
-Give each goal one GitHub issue. When the goal takes up a single existing issue, such as an accepted one from triage, use that issue. Otherwise open one, with a title that names the goal and a description of the goal and scope for repository readers, omitting local paths. When the goal addresses several existing issues, add each as a sub-issue of the goal's issue and list them under `addresses` in the record. If the repository has no GitHub remote, report that and continue without an issue.
+Give each goal one GitHub issue. When the goal takes up a single existing issue, such as an accepted one from triage, use that issue. Otherwise open one, with a title that names the goal and a description of the goal and scope for repository readers, omitting local paths. When the goal addresses several existing issues, add each as a sub-issue of the goal's issue and list them under `addresses` in the record, when the goal has one. If the repository has no GitHub remote, report that and continue without an issue.
 
 For goals with pages, begin the issue body with one line of Dossier links, starting with the goal page, keeping any reporter's text below it. Apply a `stage:<stage>` label for the current stage, creating the label if needed.
 
 Give every goal a directory at `goals/<slug>/` in the project's local copy. Choose a short, unique slug. Stages store their artifacts there for publication with the tree; keep unpublished material in a `private/` folder.
 
 <important if="the next step is to do it now">
-Use the `ship` skill in this session, giving it the goal as you stated it, the issue, and the goal's directory. It makes and proves the change, saves demos in the goal's `demos/` directory, and carries the pull request to merge readiness, so this route has no handoff between sessions. Keep each demo under Dossier's 50 MiB limit, compressing videos as needed. An outcome that needs no code change is delivered here directly.
+Use the `ship` skill in this session, giving it the goal as you stated it, the issue, and the goal's directory. It makes and proves the change, saves demos in the goal's `demos/` directory, and carries the pull request to merge readiness, so this route has no handoff between sessions. Keep each demo under Dossier's 50 MiB limit, compressing videos as needed. An outcome that needs no code change is delivered here directly; then close the goal's issue and the sub-issues this session added to it.
 
 This route needs no goal record, goal page, or entry in `goals/goals.json`. Its demos reach the reader through the pull request.
 </important>
