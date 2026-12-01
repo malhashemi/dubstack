@@ -63,4 +63,4 @@ query($o:String!,$n:String!,$num:Int!){ repository(owner:$o,name:$n){ issue(numb
   comments(last:5){ nodes{ author{ login } body } } } } }'
 ```
 
-`stateReason` tells a close as not planned from one as completed or duplicate, and the latest comments show whether the reply was posted as approved.
+`stateReason` tells a close as not planned from one as completed or duplicate. Check the reply by the comment URL `gh issue comment` returned; when that URL was lost, as after an interruption, page through the comments for the approved text rather than relying on the latest few.

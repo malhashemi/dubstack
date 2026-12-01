@@ -8,10 +8,10 @@ Work read-only. Change nothing in the repository and nothing on GitHub: no comme
 
 Read the repository's instructions and its settled design documents first, then each issue in your range with its comments. Judge by the code and the acceptance rule you were given, not by how the issue is phrased. Declining is as useful as accepting.
 
-- **Bug:** existing behaviour is wrong, unsafe, or contradicts the docs or contracts. Check the default branch and each version the acceptance rule supports. Recommend accepting when it is real on any of them, and say where a fix exists but has not reached a supported release. When it is not a bug, recommend declining and cite the file.
+- **Bug:** existing behaviour is wrong, unsafe, or contradicts the docs or contracts. Check the default branch and each version the acceptance rule supports. Recommend accepting when it is real on a version the rule accepts bugs for, and say where a fix exists but has not reached a supported release. When it is not a bug, recommend declining and cite the file.
 - **Feature:** a new capability. Recommend accepting only when the acceptance rule holds, checking each of its conditions in the code. When the reporter can do it with what exists today, recommend declining and say what they use instead.
 - **Needs info** only when the issue cannot be judged without the reporter's answer; say exactly what is missing.
-- **Duplicate** when another issue asks for the same thing: one in the snapshot, in any range, or an existing open or closed issue the repository's search finds. Name the original, preferring one already decided.
+- **Duplicate** when another issue asks for the same thing: one in the snapshot, in any range, or an existing open or closed issue the repository's search finds. Name the original: follow any chain of duplicates to the issue that is not itself one, and prefer an issue already decided.
 - **Security:** flag an issue that is a vulnerability or weakens a security boundary.
 - **Effort:** estimate the work as Low, Medium, or High.
 
