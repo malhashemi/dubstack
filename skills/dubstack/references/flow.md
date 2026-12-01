@@ -55,7 +55,7 @@ Each stage ends by naming its output for the next stage, and the user returns to
 - **Architecture:** `architecture-review` over the areas that keep changing; candidates the user takes up go to basecamp.
 - **Reference sources:** `upstream-source`, update mode, when a dependency's version moves.
 - **Dependencies:** a bot such as Renovate opens the update pull requests and `babysit-pr` carries each to merge readiness. It merges only when requested. A major upgrade that needs code changes becomes a goal.
-- **Issues:** each one worth doing becomes a goal through basecamp.
+- **Issues:** `issue-triage` researches the undecided ones, explains each plainly, and applies the decisions the user makes on its page. When the repository has no support process yet, it sets one up first, so people and agents know how to file and what is planned. Each accepted issue worth doing becomes a goal through basecamp, which takes up that issue rather than opening another.
 - **Test suite:** `test-suite-audit`, on demand, when the tests or CI cost more than the protection they give. It runs without a goal or Dossier and ends at a pull request of its own, which `babysit-pr` can carry to merge readiness.
 
 ## Anywhere
@@ -74,4 +74,4 @@ Each stage ends by naming its output for the next stage, and the user returns to
 
 The stages that keep records and pages in the project's tree need Dossier: `project-home`, `basecamp`, `research`, `prototype`, `design-interview`, `conversational-interview`, `structure-outline`, `implement-outline`, `architecture-review`, and `project-scaffolding`, which runs as a goal. [Dossier setup](dossier-setup.md) walks through access to an existing deployment or hosting one.
 
-These work without it: `orchestration-setup`, `stack-preferences`, `upstream-source`, `test-suite-audit`, `ship`, `refine`, `describe-pr` (its description and walkthrough stay local), `babysit-pr`, `modernize`, `brand-skill-generator` (its interview runs from a temporary folder), `visualize-html` (local pages), `svg-design`, and `skill-writing`.
+These work without it: `orchestration-setup`, `stack-preferences`, `upstream-source`, `test-suite-audit`, `issue-triage` (its page stays local without a project tree), `ship`, `refine`, `describe-pr` (its description and walkthrough stay local), `babysit-pr`, `modernize`, `brand-skill-generator` (its interview runs from a temporary folder), `visualize-html` (local pages), `svg-design`, and `skill-writing`.

@@ -20,6 +20,7 @@ pages:
     path: <its path relative to the goal's directory>
 repository: <absolute path of the repository>
 issue: <URL of the GitHub issue, or none, with the reason>
+addresses: <URLs of the existing issues the goal added as sub-issues of its issue, or none>
 directory: <absolute path of the goal's directory>
 page: <absolute path of the page, index.html in the goal's directory>
 link: <the goal page's Dossier link>
